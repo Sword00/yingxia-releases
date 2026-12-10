@@ -1,0 +1,19 @@
+{
+  "version": "0.13.1",
+  "url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.1/yingxia-v0.13.1.zip",
+  "urls": [
+    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.1/yingxia-v0.13.1.zip",
+    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.1/yingxia-v0.13.1.zip"
+  ],
+  "size": 233779907,
+  "sha256": "d2087894b658289994f369469fa9e088ec4a832540a38abf304b742418747b0e",
+  "date": "2026-12-10",
+  "notes": "批量开户：住宅代理不足时自动多提并补提（最多两次），仍不足才报错；逐字输入按真人节奏变速；同步快捷键为 Ctrl+Alt+S",
+  "patch_url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.1/yingxia-v0.13.1-patch.zip",
+  "patch_urls": [
+    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.1/yingxia-v0.13.1-patch.zip",
+    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.1/yingxia-v0.13.1-patch.zip"
+  ],
+  "patch_size": 508088,
+  "patch_sha256": "050a8e6492bff1df66eaf99581852a6f56c98f8af4af5b547b1b8b352d0bfd5a"
+}
