@@ -1,19 +1,19 @@
 {
-  "version": "0.13.3",
-  "url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.3/yingxia-v0.13.3.zip",
+  "version": "0.13.4",
+  "url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4.zip",
   "urls": [
-    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.3/yingxia-v0.13.3.zip",
-    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.3/yingxia-v0.13.3.zip"
+    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4.zip",
+    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4.zip"
   ],
-  "size": 233800592,
-  "sha256": "68a02349752ff7a35477e9bd2993f298ba6cbf7047f7eeec6cb9477a6f2261fb",
-  "date": "2026-12-11",
-  "notes": "加快影匣启动和平台开户。住宅代理凑足即可继续开户，自动启动复用本次有效出口检测。开户后自动勾选本批成功打开的窗口。优化标签栏按位置切换和窗口控件同步，调整环境工具栏与代理列表。",
-  "patch_url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.3/yingxia-v0.13.3-patch.zip",
+  "size": 233788276,
+  "sha256": "a6a8375c5be1356c1aa9a7dae76ed9f2b9887613f989d1747cda634a7dc38623",
+  "date": "2026-12-16",
+  "notes": "v0.13.4",
+  "patch_url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4-patch.zip",
   "patch_urls": [
-    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.3/yingxia-v0.13.3-patch.zip",
-    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.3/yingxia-v0.13.3-patch.zip"
+    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4-patch.zip",
+    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4-patch.zip"
   ],
-  "patch_size": 528753,
-  "patch_sha256": "2ad25ebd7ceae180345d641619e23f8534c4ce41f6752e38cb2fcbafaf277846"
+  "patch_size": 530968,
+  "patch_sha256": "9976a53b0a22f3edba36c112135a88c4656c94b09fc353cd87c0642804f33e99"
 }
