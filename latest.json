@@ -1,19 +1,19 @@
 {
-  "version": "0.13.4",
-  "url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4.zip",
+  "version": "0.13.5",
+  "url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.5/yingxia-v0.13.5.zip",
   "urls": [
-    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4.zip",
-    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4.zip"
+    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.5/yingxia-v0.13.5.zip",
+    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.5/yingxia-v0.13.5.zip"
   ],
-  "size": 233788276,
-  "sha256": "a6a8375c5be1356c1aa9a7dae76ed9f2b9887613f989d1747cda634a7dc38623",
-  "date": "2026-12-16",
-  "notes": "v0.13.4",
-  "patch_url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4-patch.zip",
+  "size": 233788996,
+  "sha256": "e23b24a626eaf405d9b4c10b8c1d8fc179fee87f10b38aa34ee1c45f7d551202",
+  "date": "2026-12-18",
+  "notes": "中国区代理改为精确提取并禁用住宅筛选，按所需数量提取、不补提。",
+  "patch_url": "https://gh-proxy.com/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.5/yingxia-v0.13.5-patch.zip",
   "patch_urls": [
-    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4-patch.zip",
-    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.4/yingxia-v0.13.4-patch.zip"
+    "https://ghfast.top/https://github.com/Sword00/yingxia-releases/releases/download/v0.13.5/yingxia-v0.13.5-patch.zip",
+    "https://github.com/Sword00/yingxia-releases/releases/download/v0.13.5/yingxia-v0.13.5-patch.zip"
   ],
-  "patch_size": 530968,
-  "patch_sha256": "9976a53b0a22f3edba36c112135a88c4656c94b09fc353cd87c0642804f33e99"
+  "patch_size": 531680,
+  "patch_sha256": "bfe6c86d5f1aec8f25498afe0d8f9edad7ee3c5cf555dda99c2f71dde94b7f89"
 }
